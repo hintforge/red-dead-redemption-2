@@ -1,25 +1,36 @@
-# Red Dead Redemption 2 — Hintforge Companion
+# Red Dead Redemption 2
 
-![Red Dead Redemption 2 companion status — coverage, verification, spoiler control, save reader, and tools](assets/readme-status-card.svg)
+![Red Dead Redemption 2 companion status: coverage, verification, spoiler control, save reader, and tools](assets/readme-status-card.svg)
 
-A spoiler-controlled hint companion for **Red Dead Redemption 2**'s story mode, built for the long ride: collectibles, challenges, missables, and what each chapter quietly closes behind you. Built in the [Hintforge](https://github.com/hintforge/builder) format: a sidekick that answers only from these guide files, at the spoiler level you set, and that keeps track of where you are so you can step away and pick back up.
+A free, spoiler-controlled hint guide for Red Dead Redemption 2's story mode. Get help with collectibles, challenges and what each chapter closes behind you. Your AI agent answers only from the guide files and keeps your place so you can pick back up.
 
 ## Use it
 
-You need a Hintforge reader running in Claude Code, Codex, or OpenClaw. Point it at this repo:
+Install the [reader](https://github.com/hintforge/reader) in any AI agent that can read files on your computer, then tell it:
 
 > Load the Red Dead Redemption 2 guide from github.com/hintforge/red-dead-redemption-2
 
-Then just ask: *"what will I miss if I finish this chapter," "where's the nearest cigarette card," "where was I."* Runtime setup lives in [`hintforge/reader`](https://github.com/hintforge/reader).
+Try "what will I miss if I finish this chapter", "where's the nearest cigarette card" or "where was I".
+
+The guide uses the [Hintforge](https://github.com/hintforge/builder) format. The agent reads and writes only files you control.
 
 ## Spoilers
 
-**You** decide how much this guide volunteers, through two dials: enemy warnings and puzzle hints. Out of the box it names no enemies ahead of time and, for puzzles, only says what kind of puzzle you are looking at. On top of the dials, it holds back everything past Chapter 2 until you tell it you've moved on, so later chapters, characters' fates and late regions stay off the table. Where the sources disagree, it says so rather than picking one.
+Two dials control enemy warnings and puzzle hints. By default, the guide names no enemies ahead of time and only identifies the kind of puzzle you're facing.
 
-## Collectible maps
-
-Two map pages ship in `artifacts/`. `full_map.html` is the one to use while playing: it shows only collectibles that fit your chapter and spoiler settings, with filters, search and tick boxes for what you've found. `full_map_all_markers.html` shows every story-mode marker and is a spoiler page, for opening on purpose. The map picture is made from MapGenie's tiles and the marker positions come from rdr2map.com; both are credited on the pages.
+Everything past Chapter 2 stays hidden until you say you've moved on, including later chapters, characters' fates and late regions. Where sources disagree, the guide says so.
 
 ## What's inside
 
-A structured Markdown guide to story mode: core mechanics and settings, the camps and regions chapter by chapter, weapons, items and upgrades, every collectible set (cigarette cards, dinosaur bones, dreamcatchers, rock carvings, exotics, legendary animals and fish, treasure maps, graves and more) with where to find each one, the Honor and bounty systems, the strangers and characters you meet, the single-player achievements, and the points of no return. Red Dead Online is out of scope. The companion reads and writes only the files you control.
+- Core mechanics, settings, Honor and bounty systems.
+- Camps and regions by chapter, strangers and characters, weapons, items and upgrades.
+- Challenges, missables, points of no return and single-player achievements.
+- Every collectible set and its locations: cigarette cards, dinosaur bones, dreamcatchers, rock carvings, exotics, legendary animals and fish, treasure maps, graves and more.
+
+Red Dead Online is out of scope.
+
+## Collectible maps
+
+In `artifacts/`, `full_map.html` follows your chapter and spoiler settings, with filters, search and tick boxes. `full_map_all_markers.html` shows every story-mode marker and contains spoilers.
+
+Both pages credit MapGenie for map tiles and rdr2map.com for marker positions.
