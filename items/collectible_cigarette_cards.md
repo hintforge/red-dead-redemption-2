@@ -18,7 +18,7 @@ _source: https://www.powerpyx.com/red-dead-redemption-2-all-cigarette-card-locat
 _source: https://www.rdr2.org/guides/red-dead-redemption-2-all-cigarette-cards-location-guide/ (P2 research 2026-10-30) · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:community-wiki]
 > **Cross-system dependency** -- see `dependencies.md` DEP-007.
 
-- Set names differ between sources: the PowerPyx page (P1) lists Famous Gunslingers, Artists, Vistas of America, Gems of Beauty, Flora of America, Stars of the Stage, Fauna of America, Marvels of Travel, World Champions, Amazing Inventions, Horses and Americans; the rdr2.org page (P2) names them as in the table below. The twelve sets match one for one; the table uses rdr2.org's names.
+- Set names differ between sources: the PowerPyx page lists Famous Gunslingers, Artists, Vistas of America, Gems of Beauty, Flora of America, Stars of the Stage, Fauna of America, Marvels of Travel, World Champions, Amazing Inventions, Horses and Americans; the rdr2.org page names them as in the table below. The twelve sets match one for one; the table uses rdr2.org's names.
 _source: https://www.powerpyx.com/red-dead-redemption-2-all-cigarette-card-locations/ ; https://www.rdr2.org/guides/red-dead-redemption-2-all-cigarette-cards-location-guide/ (P1 and P2 research 2026-10-30) · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 2 sources, 1 language]
 
 - The card titles "Rio Bravo", "Tall Trees" and "The Grizzlies" are titles, not where the card lies.

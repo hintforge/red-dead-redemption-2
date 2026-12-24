@@ -70,7 +70,7 @@ _source: https://reddead.fandom.com/wiki/Missable_Content_in_Redemption_2 (P1 re
 
 ## Homestead stashes (Breaking and Entering)
 
-- "Breaking and Entering" needs the stash from 4 homesteads. Some homesteads are lost to the story, so do them early. Catfish Jackson's, Radley's House and Watson's Cabin are named in P1; the full list and unlock chains are incomplete. [unlock-chain incomplete -- container/tier unknown]
+- "Breaking and Entering" needs the stash from 4 homesteads. Some homesteads are lost to the story, so do them early. Catfish Jackson's, Radley's House and Watson's Cabin are named; the full list and unlock chains are incomplete. [unlock-chain incomplete -- container/tier unknown]
 _source: https://www.powerpyx.com/red-dead-redemption-2-trophy-guide-roadmap/ ; https://steamcommunity.com/stats/1174180/achievements ; https://www.ign.com/wikis/red-dead-redemption-2/Collectibles (P1 research 2026-10-30) · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · missable: yes · achievement: breaking_and_entering · achievement-hidden: no · trigger_type: collection_ [Confirmed: 3 sources, 1 language]
 
 Seven homestead stashes are known (P2, one PowerPyx guide); regions for three were not stated. [location inventory incomplete]
@@ -92,10 +92,10 @@ _source: https://powerpyx.com/red-dead-redemption-2-homestead-stash-locations (P
 - A fourth stash, Carmody Dell, may also count for "Breaking and Entering"; the PowerPyx author could not confirm it (key: unknown).
 _source: https://powerpyx.com/red-dead-redemption-2-homestead-stash-locations (P2 research 2026-10-30) · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:editorial-en]
 
-## Where the camp-request items are found (P2)
+## Where the camp-request items are found
 
 - Item-request world spots (the Chapter 3 requests among them): Mary-Beth's Fountain Pen -- Osman Grove | Jack's Penny Dreadful -- Osman Grove, Clawson's Rest, Pleasance or Downes Ranch | Molly's Pocket Mirror -- Martha's Swain | Pearson's Naval Compass -- the Braithwaite Manor boathouse | Dutch's Pipe and Lenny's Pocket Watch -- Vetter's Echo | Hosea's book -- a table inside Hagen Orchards northwest of Saint Denis | Sadie's Harmonica -- Granger's Hoggery | Oleander Sage -- the Lemoyne swamps | Bourbon and Hair Pomade -- general stores | Moonshine -- any fence. A third-party item-request layer has 11 markers with no location text, so its coordinates cannot be used.
 _source: https://reddead.fandom.com/wiki/Missable_Content_in_Redemption_2 ; https://guides4gamers.com/red-dead-redemption-2/pois/item-requests/ (P2 research 2026-10-30) · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:community-wiki]
 
-- Hunting-request locations (Ms. Hobbs) and stranger-strand locations were not researched in P2. [location inventory incomplete]
+- Hunting-request locations (Ms. Hobbs) and stranger-strand locations were not researched. [location inventory incomplete]
 _source: https://www.powerpyx.com/red-dead-redemption-2-all-hunting-request-locations/ (P1 and P2 research 2026-10-30) · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:editorial-en]

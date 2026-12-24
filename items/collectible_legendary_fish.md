@@ -50,7 +50,7 @@ _source: https://www.shacknews.com/article/108180/all-legendary-fish-locations-i
 - The Fandom navbox also lists Channel Catfish and Northern Pike as legendary fish, and a third-party map shows 14 fish markers. P1 guessed the Northern Pike belongs to Red Dead Online; P2 found it in the story-mode fish pages (see the Northern Pike row below), so the guess is dropped.
 _source: https://reddead.fandom.com/wiki/A_Fisher_of_Fish ; https://www.rdr2.org/guides/fisher-fish-legendary-fish-locations-guide/ ; https://rdr2map.com/ (P1 and P2 research 2026-10-30) · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 3 sources, 1 language]
 
-## Second reading of the fish (P2, rdr2.org and the Fandom fish page)
+## Second reading of the fish (rdr2.org and the Fandom fish page)
 
 | Fish | Water body / landmark | Lure | Earliest | tier |
 |---|---|---|---|---|

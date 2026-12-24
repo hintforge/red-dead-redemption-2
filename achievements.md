@@ -247,7 +247,7 @@ _source: https://www.powerpyx.com/red-dead-redemption-2-trophy-guide-roadmap/ ; 
 - **enemy-tier:** 1
 - **puzzle-tier:** 1
 - **spoiler:** progression
-- **notes:** the inventory of homesteads is incomplete in P1.
+- **notes:** the inventory of homesteads is incomplete.
 
 ### Errand Boy
 
