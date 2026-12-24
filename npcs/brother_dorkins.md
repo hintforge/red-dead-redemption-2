@@ -14,11 +14,11 @@ Neutral stranger in Saint Denis who gives the Honor missions "Help a Brother Out
 
 ## Recruitment / Access
 
-- Chapter 4, Saint Denis: `sections/chapter_4_saint_denis_shady_belle.md`.
+- Chapter 4, Saint Denis: `sections/chapter_4.md`.
 
 ## Quests
 
-- Both missions are Honor missions and are missable; "Brothers and Sisters, One and All" is required for a Chapter 6 mission: `sections/chapter_4_saint_denis_shady_belle.md`, `sections/chapter_6_beaver_hollow.md`.
+- Both missions are Honor missions and are missable; "Brothers and Sisters, One and All" is required for a Chapter 6 mission: `sections/chapter_4.md`, `sections/chapter_6.md`.
 
 ## Missability
 
@@ -26,4 +26,4 @@ Neutral stranger in Saint Denis who gives the Honor missions "Help a Brother Out
 
 ## See also
 
-- `sections/chapter_4_saint_denis_shady_belle.md`; `achievements.md` (Lending a Hand)
+- `sections/chapter_4.md`; `achievements.md` (Lending a Hand)

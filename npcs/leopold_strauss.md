@@ -23,7 +23,7 @@ Friendly camp moneylender who runs the "Money Lending and Other Sins" Honor miss
 - Money Lending I-III (Chapter 2, expire with the chapter); the later parts follow in later chapters: `sections/chapter_2_horseshoe_overlook.md`, `sections/missables.md`.
 _source: derived from the pointed-to claims (P1 and P2 research 2026-10-30) · capture: derived · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_
 
-- Money Lending IV (Chapter 3), V (Chapter 4; can auto-cancel if a debtor is knocked out or killed during a homestead robbery), VI-VII (Chapter 6; vanish if a later widow mission is done first): `sections/chapter_3_clemens_point.md`, `sections/chapter_6_beaver_hollow.md`, `sections/missables.md`.
+- Money Lending IV (Chapter 3), V (Chapter 4; can auto-cancel if a debtor is knocked out or killed during a homestead robbery), VI-VII (Chapter 6; vanish if a later widow mission is done first): `sections/chapter_3.md`, `sections/chapter_6.md`, `sections/missables.md`.
 _source: derived from the pointed-to claims (P1 and P2 research 2026-10-30) · capture: derived · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_
 
 ## Missability

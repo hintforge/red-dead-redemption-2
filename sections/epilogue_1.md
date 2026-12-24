@@ -1,4 +1,4 @@
-# Sections -- Epilogue Part 1: Pronghorn Ranch
+# Sections -- Epilogue Part 1
 
 **status:** research-integrated
 **last_reconciled:** 2026-10-30
@@ -6,7 +6,7 @@
 
 Everything in this file is `story` and gated by the player's progress ceiling (Chapter 1-2).
 
-- Missions: The Wheel; Simple Pleasures; Farming, For Beginners; Fatherhood, For Beginners; Old Habits; Fatherhood, For Idiots; Jim Milton Rides, Again?; Motherhood; Gainful Employment; The Landowning Classes; Home of the Gentry?. There are 11 missions in 8 possible orders. The setting is 1907.
+- Missions (Pronghorn Ranch): The Wheel; Simple Pleasures; Farming, For Beginners; Fatherhood, For Beginners; Old Habits; Fatherhood, For Idiots; Jim Milton Rides, Again?; Motherhood; Gainful Employment; The Landowning Classes; Home of the Gentry?. There are 11 missions in 8 possible orders. The setting is 1907.
 _source: https://reddead.fandom.com/wiki/Missions_in_Redemption_2 ; https://www.ign.com/wikis/red-dead-redemption-2/Collectibles (P1 research 2026-10-30) · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Confirmed: 2 sources, 1 language]
 
 - Missable: the horse Rachel, available after "The Wheel", is unique.

@@ -1,4 +1,4 @@
-# Sections -- Epilogue Part 2: Beecher's Hope
+# Sections -- Epilogue Part 2
 
 **status:** research-integrated
 **last_reconciled:** 2026-10-30
@@ -6,7 +6,7 @@
 
 Everything in this file is `story` and gated by the player's progress ceiling (Chapter 1-2).
 
-- Missions: Bare Knuckle Friendships; An Honest Day's Labors; Home Improvement for Beginners; The Tool Box; A New Jerusalem; A Quick Favor for an Old Friend; Uncle's Bad Day; The Best of Women (cutscene); Trying Again; A Really Big Bastard; A New Future Imagined; American Venom. The wiki counts 12 missions plus an optional credits mission.
+- Missions (Beecher's Hope): Bare Knuckle Friendships; An Honest Day's Labors; Home Improvement for Beginners; The Tool Box; A New Jerusalem; A Quick Favor for an Old Friend; Uncle's Bad Day; The Best of Women (cutscene); Trying Again; A Really Big Bastard; A New Future Imagined; American Venom. The wiki counts 12 missions plus an optional credits mission.
 _source: https://reddead.fandom.com/wiki/Missions_in_Redemption_2 ; https://www.ign.com/wikis/red-dead-redemption-2/Collectibles (P1 research 2026-10-30) · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Confirmed: 2 sources, 1 language]
 
 - The ranch's debt to the bank can only be cleared through story missions; money earned elsewhere cannot be used.

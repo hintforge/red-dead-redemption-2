@@ -15,7 +15,7 @@ Mechanical moral meter that moves with the player's choices. Pointers only; clai
 ## Capabilities
 
 - High Honor gives store discounts and special outfits; low Honor gives more loot: `mechanics.md`.
-- Honor missions are optional, chapter-bound missions counted by the "Lending a Hand" achievement; one needs Honor level 4: `mechanics.md`, `sections/chapter_6_beaver_hollow.md`, `achievements.md`.
+- Honor missions are optional, chapter-bound missions counted by the "Lending a Hand" achievement; one needs Honor level 4: `mechanics.md`, `sections/chapter_6.md`, `achievements.md`.
 
 ## Achievements
 

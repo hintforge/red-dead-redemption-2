@@ -71,7 +71,7 @@ _source: https://www.powerpyx.com/red-dead-redemption-2-trophy-guide-roadmap/ (P
 - **missable:** no
 - **ponr-window:** n/a
 - **prereqs:** none
-- **vector-binding:** `sections/chapter_3_clemens_point.md`
+- **vector-binding:** `sections/chapter_3.md`
 - **live-check:** unverified against live platform list
 - **enemy-tier:** 2
 - **puzzle-tier:** 2
@@ -86,7 +86,7 @@ _source: https://www.powerpyx.com/red-dead-redemption-2-trophy-guide-roadmap/ (P
 - **missable:** no
 - **ponr-window:** n/a
 - **prereqs:** none
-- **vector-binding:** `sections/chapter_4_saint_denis_shady_belle.md`
+- **vector-binding:** `sections/chapter_4.md`
 - **live-check:** unverified against live platform list
 - **enemy-tier:** 3
 - **puzzle-tier:** 3
@@ -101,7 +101,7 @@ _source: https://www.powerpyx.com/red-dead-redemption-2-trophy-guide-roadmap/ (P
 - **missable:** no
 - **ponr-window:** n/a
 - **prereqs:** none
-- **vector-binding:** `sections/chapter_5_guarma.md`
+- **vector-binding:** `sections/chapter_5.md`
 - **live-check:** unverified against live platform list
 - **enemy-tier:** 3
 - **puzzle-tier:** 3
@@ -116,7 +116,7 @@ _source: https://www.powerpyx.com/red-dead-redemption-2-trophy-guide-roadmap/ (P
 - **missable:** no
 - **ponr-window:** n/a
 - **prereqs:** none
-- **vector-binding:** `sections/chapter_6_beaver_hollow.md`
+- **vector-binding:** `sections/chapter_6.md`
 - **live-check:** unverified against live platform list
 - **enemy-tier:** 3
 - **puzzle-tier:** 3
@@ -131,7 +131,7 @@ _source: https://www.powerpyx.com/red-dead-redemption-2-trophy-guide-roadmap/ (P
 - **missable:** no
 - **ponr-window:** n/a
 - **prereqs:** none
-- **vector-binding:** `sections/epilogue_1_pronghorn_ranch.md`
+- **vector-binding:** `sections/epilogue_1.md`
 - **live-check:** unverified against live platform list
 - **enemy-tier:** 3
 - **puzzle-tier:** 3
@@ -146,7 +146,7 @@ _source: https://www.powerpyx.com/red-dead-redemption-2-trophy-guide-roadmap/ (P
 - **missable:** no
 - **ponr-window:** n/a
 - **prereqs:** none
-- **vector-binding:** `sections/epilogue_2_beechers_hope.md`
+- **vector-binding:** `sections/epilogue_2.md`
 - **live-check:** unverified against live platform list
 - **enemy-tier:** 3
 - **puzzle-tier:** 3
@@ -161,7 +161,7 @@ _source: https://www.powerpyx.com/red-dead-redemption-2-trophy-guide-roadmap/ (P
 - **missable:** no
 - **ponr-window:** n/a
 - **prereqs:** none
-- **vector-binding:** `sections/epilogue_2_beechers_hope.md`
+- **vector-binding:** `sections/epilogue_2.md`
 - **live-check:** unverified against live platform list
 - **enemy-tier:** 3
 - **puzzle-tier:** 3
@@ -542,7 +542,7 @@ _source: https://www.powerpyx.com/red-dead-redemption-2-trophy-guide-roadmap/ ; 
 - **missable:** no
 - **ponr-window:** n/a
 - **prereqs:** Chapter 4 reached
-- **vector-binding:** `sections/chapter_4_saint_denis_shady_belle.md`
+- **vector-binding:** `sections/chapter_4.md`
 - **live-check:** seen on the live Steam page 2026-10-30
 - **enemy-tier:** 2
 - **puzzle-tier:** 2

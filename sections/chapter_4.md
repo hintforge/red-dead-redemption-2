@@ -1,4 +1,4 @@
-# Sections -- Chapter 4: Saint Denis (camp: Shady Belle)
+# Sections -- Chapter 4
 
 **status:** research-integrated
 **last_reconciled:** 2026-10-30

@@ -14,7 +14,7 @@ Friendly stranger north of Saint Denis (a later chapter than the player's) who g
 
 ## Recruitment / Access
 
-- Unlocks after the Chapter 4 mission "The Gilded Cage"; saving him there gives his business card: `items/collectible_exotics.md`, `sections/chapter_4_saint_denis_shady_belle.md`.
+- Unlocks after the Chapter 4 mission "The Gilded Cage"; saving him there gives his business card: `items/collectible_exotics.md`, `sections/chapter_4.md`.
 
 ## Quests
 

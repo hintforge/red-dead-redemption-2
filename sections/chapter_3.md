@@ -1,4 +1,4 @@
-# Sections -- Chapter 3: Clemens Point
+# Sections -- Chapter 3
 
 **status:** research-integrated
 **last_reconciled:** 2026-10-30
@@ -6,7 +6,7 @@
 
 Context: gang camped near Rhodes, exploiting a feud between two local families. Gated by the player's progress ceiling (Chapter 1-2) until the player says they have progressed.
 
-- Missions: Further Questions of Female Suffrage; Friends in Very Low Places; A Short Walk in a Pretty Town; Blood Feuds, Ancient and Modern; The Battle of Shady Belle; The New South; The Course of True Love I-III; American Distillation; An Honest Mistake; Advertising, The New American Art; Magicians for Sport; The Fine Joys of Tobacco; Horse Flesh for Dinner; Blessed are the Peacemakers; Preaching Forgiveness as He Went; Sodom? Back to Gomorrah; Money Lending and Other Sins IV. The wiki counts 20 missions (21 with "An American Pastoral Scene").
+- Missions (Clemens Point): Further Questions of Female Suffrage; Friends in Very Low Places; A Short Walk in a Pretty Town; Blood Feuds, Ancient and Modern; The Battle of Shady Belle; The New South; The Course of True Love I-III; American Distillation; An Honest Mistake; Advertising, The New American Art; Magicians for Sport; The Fine Joys of Tobacco; Horse Flesh for Dinner; Blessed are the Peacemakers; Preaching Forgiveness as He Went; Sodom? Back to Gomorrah; Money Lending and Other Sins IV. The wiki counts 20 missions (21 with "An American Pastoral Scene").
 _source: https://reddead.fandom.com/wiki/Missions_in_Redemption_2 ; https://www.ign.com/wikis/red-dead-redemption-2/Collectibles (P1 research 2026-10-30) · capture: web_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Confirmed: 2 sources, 1 language]
 
 - Missable: The Course of True Love I-III, Money Lending IV, Chapter 3 companion activities and Chapter 3-only item requests (Hosea's ginseng, Kieran's burdock, Molly's mirror) end with the chapter. Latest safe: the last mission of the chapter.

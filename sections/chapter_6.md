@@ -1,4 +1,4 @@
-# Sections -- Chapter 6: Beaver Hollow
+# Sections -- Chapter 6
 
 **status:** research-integrated
 **last_reconciled:** 2026-10-30
@@ -6,7 +6,7 @@
 
 Context: a depleted gang in the northeast; internal fractures. Gated (late-game and story) by the player's progress ceiling (Chapter 1-2).
 
-- Missions: The Course of True Love IV-V; Money Lending and Other Sins VI-VII; Visiting Hours; Just a Social Call; The Delights of Van Horn; A Rage Unleashed; Mrs. Sadie Adler, Widow I-II; The Bridge to Nowhere; My Last Boy; Our Best Selves; Red Dead Redemption; Goodbye, Dear Friend; Archeology for Beginners; Honor, Amongst Thieves; The Fine Art of Conversation; Favored Sons; The King's Son; Do Not Seek Absolution I-II; Of Men and Angels I-II. The wiki counts 25 missions.
+- Missions (Beaver Hollow): The Course of True Love IV-V; Money Lending and Other Sins VI-VII; Visiting Hours; Just a Social Call; The Delights of Van Horn; A Rage Unleashed; Mrs. Sadie Adler, Widow I-II; The Bridge to Nowhere; My Last Boy; Our Best Selves; Red Dead Redemption; Goodbye, Dear Friend; Archeology for Beginners; Honor, Amongst Thieves; The Fine Art of Conversation; Favored Sons; The King's Son; Do Not Seek Absolution I-II; Of Men and Angels I-II. The wiki counts 25 missions.
 _source: https://reddead.fandom.com/wiki/Missions_in_Redemption_2 ; https://www.ign.com/wikis/red-dead-redemption-2/Collectibles (P1 research 2026-10-30) · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Confirmed: 2 sources, 1 language]
 
 - Missable: Do Not Seek Absolution I-II (needs Honor level 4), The Course of True Love IV-V, Money Lending VI-VII (they vanish if "Mrs. Sadie Adler, Widow" is finished first), Archeology for Beginners, Honor Amongst Thieves and Of Men and Angels.
