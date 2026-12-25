@@ -4,7 +4,7 @@
 **last_reconciled:** 2026-12-24
 **research_run:** P1 2026-10-30; P2 2026-10-30
 
-144 cards in 12 sets of 12, each with a location from two sources. The "Location" column is one guide's wording, which often points at letters on the map; the "Named place" column is the wiki's, which names the building or camp. Where they disagree the row says "differs". Try the named place first.
+144 cards in 12 sets of 12, each with a location from two sources. The "Location" column is one guide's wording, which often points at letters on the map; the "Named place" column is the wiki's, which names the building or camp. Try the named place first. The two cards the sources place differently have their own table at the end.
 
 - Strand "Smoking and Other Hobbies" with Phineas T. Ramsbottom is available in Chapter 2 after the mission "Who is Not Without Sin"; he gives one card on meeting.
 _source: https://www.powerpyx.com/red-dead-redemption-2-all-cigarette-card-locations/ (P1 research 2026-10-30) · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · entity: phineas_ramsbottom · entity-status: friendly_ [Single source -- verify · class:editorial-en]
@@ -35,7 +35,6 @@ _source: https://www.rdr2.org/guides/red-dead-redemption-2-all-cigarette-cards-l
 | Set | Card | Location | Named place (wiki) | tier |
 |---|---|---|---|---|
 | Amazing Inventions | Camera | building south of the photo studio, Saint Denis | Saint Denis: found in the building just south of the Photo Studio on the balcony | progression |
-| Amazing Inventions | Cylinder Phonograph | inside Keane's Saloon, Valentine | differs: Smithfield's Saloon, Valentine: street-facing windowsill next to the piano | progression |
 | Amazing Inventions | Dynamite | Shady Belle area, southwest of Saint Denis, south of Caliga Hall (wording as source) | Shady Belle: back porch of the mansion, on the railing (may be gone in Chapter 6) | late-game |
 | Amazing Inventions | Electrical Execution Apparatus | 2nd floor of a house north of Little Creek River, West Elizabeth | Hanging Dog Ranch: under the upstairs bunk bed in the house | progression |
 | Amazing Inventions | Electrical Light Bulb | back door of a building northwest of Brandywine Drop | Doverhill: on a crate near the back door of the facility | progression |
@@ -65,7 +64,6 @@ _source: https://www.rdr2.org/guides/red-dead-redemption-2-all-cigarette-cards-l
 | Breeds of Horses | Nokota | stable in southern Rhodes | Rhodes: on a workbench inside the stable, south of the gunsmith | progression |
 | Breeds of Horses | Ardennes | shelf in Wallace Station | Wallace Station: on the train platform's middle shelf | progression |
 | Breeds of Horses | Dutch Warmblood | mantel inside Dawns Ranch southwest of Valentine (name as source) | Downes Ranch: on the mantelpiece next to the bunk-bed in the cottage | progression |
-| Breeds of Horses | Turkoman | workbench in a cabin near O'Creagh's Run, Grizzlies East | differs: Fort Wallace, crate at the base of the northwest tower, open only for part of the story | progression |
 | Breeds of Horses | Hungarian Halfbreed | hole in the blacksmith door, Armadillo (epilogue) | Armadillo: through a hole in the blacksmith's front door and on the floor. The blacksmith is in the north end of town | story |
 | Breeds of Horses | Mustang | hay in the barn at the same ranch southwest of Valentine | Downes Ranch: upper floor of the barn | progression |
 | Breeds of Horses | Thoroughbred | wagon in central Rhodes nearest the cotton | Rhodes: a wagon can be found northwest of the Post Office along the railroad tracks. Next to the cotton bales is the card | progression |
@@ -181,5 +179,12 @@ _source: https://www.rdr2.org/guides/red-dead-redemption-2-all-cigarette-cards-l
 
 _source: https://www.rdr2.org/guides/red-dead-redemption-2-all-cigarette-cards-location-guide/ ; https://www.rdr2.org/guides/red-dead-redemption-2-all-cigarette-cards-location-guide/2/ ; https://www.rdr2.org/guides/red-dead-redemption-2-all-cigarette-cards-location-guide/3/ (P2 research 2026-10-30) ; https://reddead.fandom.com/wiki/Cigarette_Cards and its twelve card-set pages (read 2026-12-24) · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Confirmed: 2 sources, 1 language]
 
-The two sources put two cards in different places: the Turkoman (a cabin near O'Creagh's Run, or Fort Wallace) and the Cylinder Phonograph (Keane's Saloon or Smithfield's Saloon, both in Valentine). For the Turkoman try the cabin at O'Creagh's Run first: a third-party map puts its marker there too. Neither was checked in the game.
+Two cards are in different places depending on the source, and neither was checked in the game. For the Turkoman try the cabin at O'Creagh's Run first: a third-party map puts its marker there too.
+
+| Set | Card | Location | Named place (wiki) | tier |
+|---|---|---|---|---|
+| Amazing Inventions | Cylinder Phonograph | inside Keane's Saloon, Valentine | differs: Smithfield's Saloon, Valentine: street-facing windowsill next to the piano | progression |
+| Breeds of Horses | Turkoman | workbench in a cabin near O'Creagh's Run, Grizzlies East | differs: Fort Wallace, crate at the base of the northwest tower, open only for part of the story | progression |
+
+_source: https://www.rdr2.org/guides/red-dead-redemption-2-all-cigarette-cards-location-guide/ (P2 research 2026-10-30) against https://reddead.fandom.com/wiki/Cigarette_Cards and its card-set pages (read 2026-12-24) · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:community-wiki+editorial-en]
 _source: https://www.rdr2.org/guides/red-dead-redemption-2-all-cigarette-cards-location-guide/ ; https://rdr2map.com/ ; https://reddead.fandom.com/wiki/Horses_Card_Set ; https://reddead.fandom.com/wiki/Amazing_Inventions_Card_Set (read 2026-12-24) · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Contradicted across sources -- see notes]

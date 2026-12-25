@@ -79,7 +79,6 @@ PowerPyx lists seven homestead stashes, any four of which are enough; the places
 |---|---|---|---|
 | Chez Porter | Grizzlies West, Ambarino, by Whinyard Strait, northwest of Window Rock; upper floor of the barn, by ladder | Javier's home-robbery companion activity (Chapter 2 and a later chapter); PowerPyx could still take the stash after the story but does not know whether it counts without Javier | progression |
 | Aberdeen Pig Farm | Scarlett Meadows, Lemoyne, north of Pleasance and northeast of Lonnie's Shack, close to the New Hanover border | greet the man on the porch and follow him inside; that opens the door on the south side, with a lockbox in the room. On Xbox some players' progress moved only after drinking with the couple and then looting a second stash behind a picture | none |
-| Lonnie's Shack | Scarlett Meadows, Lemoyne, just north of Pleasance | save, kill 3 of the 4 occupants, then threaten the last one, who tells you where the money is; the place depends on who is left (under a pillow, or in the grain sack in the kitchen), and it cannot be picked up untold | none |
 | Van Horn Mansion | Roanoke Ridge, New Hanover, southwest of Van Horn Trading Post off the Saint Denis road | money on the table downstairs, only when the two residents are there, which is random and rare; restarting the game helped one author | none |
 | Catfish Jacksons | Scarlett Meadows, Lemoyne, south of Rhodes on the bank of the Lannahechee River | threaten the son with the living-room shotgun; he names the chimney or the father's room (wiki), or a crate in a hole in the outside wall, right of the entrance (PowerPyx). It counts only once he has been questioned. Interacts with Money Lending V | late-game |
 | Watson's Cabin | Big Valley, West Elizabeth, north of Little Creek River, about halfway between Wallace Station and Hanging Dog Ranch | the shotgun in the cellar is the stash: climb down the ladder at the back, take it and leave. Optional extra: come back a day later, the four sons are there, and a $73 lockbox is on the kitchen table | none |
@@ -88,6 +87,14 @@ PowerPyx lists seven homestead stashes, any four of which are enough; the places
 _source: https://www.powerpyx.com/red-dead-redemption-2-homestead-stash-locations/ (re-read 2026-12-24) ; https://reddead.fandom.com/wiki/Chez_Porter ; https://reddead.fandom.com/wiki/Aberdeen_Pig_Farm ; https://reddead.fandom.com/wiki/Lonnie%27s_Shack ; https://reddead.fandom.com/wiki/Van_Horn_Mansion ; https://reddead.fandom.com/wiki/Catfish_Jacksons ; https://reddead.fandom.com/wiki/Watson%27s_Cabin ; https://reddead.fandom.com/wiki/Willard%27s_Rest (read 2026-12-24) · capture: web_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game · missable: yes_ [Confirmed: 2 sources, 1 language]
 > **Cross-system dependency** -- see `dependencies.md` DEP-023.
 > **Cross-system dependency** -- see `dependencies.md` DEP-024.
+
+The sources disagree on the seventh one, and it was not checked in the game:
+
+| Homestead | Region / landmark | Access | tier |
+|---|---|---|---|
+| Lonnie's Shack | Scarlett Meadows, Lemoyne, just north of Pleasance | save, kill 3 of the 4 occupants, then threaten the last one, who tells you where the money is. PowerPyx: under a pillow or in the grain sack in the kitchen, depending on who is left, and it cannot be picked up untold. The wiki: in a bag of rice the first time, under the floor planks the second, or in a gap behind a wall when a companion takes you there; if the last one dies on that trip, you have to find it yourself | none |
+
+_source: https://www.powerpyx.com/red-dead-redemption-2-homestead-stash-locations/ against https://reddead.fandom.com/wiki/Lonnie%27s_Shack (read 2026-12-24) · capture: web_fetch · confidence: low · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none · missable: yes_ [Single source -- verify · class:community-wiki+editorial-en]
 
 - An eighth homestead, Carmody Dell (The Heartlands, northeast of Cornwall Kerosene & Tar), may also count for "Breaking and Entering". Two readers of the PowerPyx page say so: one had the money from the fireplace there as 1 of 4, the other got the achievement right after "The Spines of America". PowerPyx itself does not list it.
 _source: https://www.powerpyx.com/red-dead-redemption-2-homestead-stash-locations/ (comments, read 2026-12-24) ; https://reddead.fandom.com/wiki/Carmody_Dell (read 2026-12-24) · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:editorial-en]
@@ -126,8 +133,11 @@ _source: https://reddead.fandom.com/wiki/Missable_Content_in_Redemption_2 ; http
 
 _source: https://www.powerpyx.com/red-dead-redemption-2-all-hunting-request-locations/ (re-read 2026-12-24) · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Single source -- verify · class:editorial-en]
 
-- Two bugs to avoid. Before you mail a request, carry no perfect carcass that the next request needs: the follow-up may then never arrive, and the chain cannot be finished. If no post office shows a poster, finish the stranger strand "The Ties That Bind Us" first if you have it open.
+- Two bugs to avoid. Before you mail a request, carry no perfect carcass that the next request needs: the follow-up may then never arrive, and the chain cannot be finished. If no post office shows a poster, one open stranger strand can be the reason; the next line names it (late-game).
 _source: https://www.powerpyx.com/red-dead-redemption-2-all-hunting-request-locations/ (re-read 2026-12-24) · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:editorial-en]
+
+- The strand that can hold the posters back is "The Ties That Bind Us": finish it first if you have it open.
+_source: https://www.powerpyx.com/red-dead-redemption-2-all-hunting-request-locations/ (re-read 2026-12-24) · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:editorial-en]
 
 - All animals of one request are mailed together, so hunt the one that has to ride on the saddle last, or it may spoil. The medium-sized ones (opossum, skunk, beaver) are accepted even after skinning.
 _source: https://reddead.fandom.com/wiki/A_Better_World,_A_New_Friend (read 2026-12-24) · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:community-wiki]
