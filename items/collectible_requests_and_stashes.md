@@ -1,7 +1,7 @@
 # Red Dead Redemption 2 -- Hunting requests, camp requests, companion activities, homestead stashes
 
 **status:** research-integrated
-**last_reconciled:** 2026-10-30
+**last_reconciled:** 2026-12-24
 **research_run:** P1 2026-10-30; P2 2026-10-30
 
 ## Hunting requests (5), Ms. Hobbs
@@ -70,32 +70,69 @@ _source: https://reddead.fandom.com/wiki/Missable_Content_in_Redemption_2 (P1 re
 
 ## Homestead stashes (Breaking and Entering)
 
-- "Breaking and Entering" needs the stash from 4 homesteads. Some homesteads are lost to the story, so do them early. Catfish Jackson's, Radley's House and Watson's Cabin are named; the full list and unlock chains are incomplete. [unlock-chain incomplete -- container/tier unknown]
+- "Breaking and Entering" needs the stash from 4 homesteads. Some homesteads are lost to the story, so do them early. Loot everything in the house, not only the stash: the PowerPyx author's tracker did not move for the stash alone. A manual save beforehand lets you reload afterwards and keep your Honor.
 _source: https://www.powerpyx.com/red-dead-redemption-2-trophy-guide-roadmap/ ; https://steamcommunity.com/stats/1174180/achievements ; https://www.ign.com/wikis/red-dead-redemption-2/Collectibles (P1 research 2026-10-30) · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression · missable: yes · achievement: breaking_and_entering · achievement-hidden: no · trigger_type: collection_ [Confirmed: 3 sources, 1 language]
 
-Seven homestead stashes are known (P2, one PowerPyx guide); regions for three were not stated. [location inventory incomplete]
+PowerPyx lists seven homestead stashes, any four of which are enough; the places are from the wiki's page for each homestead.
 
 | Homestead | Region / landmark | Access | tier |
 |---|---|---|---|
-| Chez Porter | Ambarino, east of Whinyard Strait (search snippet); barn upper floor | Javier's home-robbery companion activity (Chapter 2 and a later chapter) | progression |
-| Aberdeen Pig Farm | not stated | follow the man on the porch inside first, or shoot out the window; south-door side room | none |
-| Lonnie's Shack | not stated | interrogate the last surviving occupant (kill 3 of 4); save first | none |
-| Van Horn Mansion | south of Van Horn Trading Post | table money; residents present at random times | none |
-| Catfish Jacksons | not stated | threaten the son with the living-room shotgun; interacts with Money Lending V | late-game |
-| Watson's Cabin | northwest of Wallace Station (search snippet) | rest twice so the four sons appear, then kill them; $73 kitchen-table lockbox | none |
-| Willard's Rest | north of Van Horn per a commenter | teach the resident to hunt, return two days later, shooting contest, dinner; the chapter gate is disputed | late-game |
+| Chez Porter | Grizzlies West, Ambarino, by Whinyard Strait, northwest of Window Rock; upper floor of the barn, by ladder | Javier's home-robbery companion activity (Chapter 2 and a later chapter); PowerPyx could still take the stash after the story but does not know whether it counts without Javier | progression |
+| Aberdeen Pig Farm | Scarlett Meadows, Lemoyne, north of Pleasance and northeast of Lonnie's Shack, close to the New Hanover border | greet the man on the porch and follow him inside; that opens the door on the south side, with a lockbox in the room. On Xbox some players' progress moved only after drinking with the couple and then looting a second stash behind a picture | none |
+| Lonnie's Shack | Scarlett Meadows, Lemoyne, just north of Pleasance | save, kill 3 of the 4 occupants, then threaten the last one, who tells you where the money is; the place depends on who is left (under a pillow, or in the grain sack in the kitchen), and it cannot be picked up untold | none |
+| Van Horn Mansion | Roanoke Ridge, New Hanover, southwest of Van Horn Trading Post off the Saint Denis road | money on the table downstairs, only when the two residents are there, which is random and rare; restarting the game helped one author | none |
+| Catfish Jacksons | Scarlett Meadows, Lemoyne, south of Rhodes on the bank of the Lannahechee River | threaten the son with the living-room shotgun; he names the chimney or the father's room (wiki), or a crate in a hole in the outside wall, right of the entrance (PowerPyx). It counts only once he has been questioned. Interacts with Money Lending V | late-game |
+| Watson's Cabin | Big Valley, West Elizabeth, north of Little Creek River, about halfway between Wallace Station and Hanging Dog Ranch | the shotgun in the cellar is the stash: climb down the ladder at the back, take it and leave. Optional extra: come back a day later, the four sons are there, and a $73 lockbox is on the kitchen table | none |
+| Willard's Rest | Roanoke Ridge, New Hanover, northeast of Brandywine Drop ("Rocky Seven" in some robbery tips) | teach the resident to hunt, return two days later, shooting contest, dinner, then the lockbox by the bed; open only after the first story mission of Chapter 6 | late-game |
 
-_source: https://powerpyx.com/red-dead-redemption-2-homestead-stash-locations (P2 research 2026-10-30) · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game · missable: yes_ [Single source -- verify · class:editorial-en]
+_source: https://www.powerpyx.com/red-dead-redemption-2-homestead-stash-locations/ (re-read 2026-12-24) ; https://reddead.fandom.com/wiki/Chez_Porter ; https://reddead.fandom.com/wiki/Aberdeen_Pig_Farm ; https://reddead.fandom.com/wiki/Lonnie%27s_Shack ; https://reddead.fandom.com/wiki/Van_Horn_Mansion ; https://reddead.fandom.com/wiki/Catfish_Jacksons ; https://reddead.fandom.com/wiki/Watson%27s_Cabin ; https://reddead.fandom.com/wiki/Willard%27s_Rest (read 2026-12-24) · capture: web_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game · missable: yes_ [Confirmed: 2 sources, 1 language]
 > **Cross-system dependency** -- see `dependencies.md` DEP-023.
 > **Cross-system dependency** -- see `dependencies.md` DEP-024.
 
-- A fourth stash, Carmody Dell, may also count for "Breaking and Entering"; the PowerPyx author could not confirm it (key: unknown).
-_source: https://powerpyx.com/red-dead-redemption-2-homestead-stash-locations (P2 research 2026-10-30) · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:editorial-en]
+- An eighth homestead, Carmody Dell (The Heartlands, northeast of Cornwall Kerosene & Tar), may also count for "Breaking and Entering". Two readers of the PowerPyx page say so: one had the money from the fireplace there as 1 of 4, the other got the achievement right after "The Spines of America". PowerPyx itself does not list it.
+_source: https://www.powerpyx.com/red-dead-redemption-2-homestead-stash-locations/ (comments, read 2026-12-24) ; https://reddead.fandom.com/wiki/Carmody_Dell (read 2026-12-24) · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:editorial-en]
+
+- Radley's House, near Rhodes Station in Scarlett Meadows, is a house from one mission, not one of PowerPyx's seven homestead stashes.
+_source: https://reddead.fandom.com/wiki/Radley%27s_House ; https://www.powerpyx.com/red-dead-redemption-2-homestead-stash-locations/ (read 2026-12-24) · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:community-wiki]
 
 ## Where the camp-request items are found
 
 - Item-request world spots (the Chapter 3 requests among them): Mary-Beth's Fountain Pen -- Osman Grove | Jack's Penny Dreadful -- Osman Grove, Clawson's Rest, Pleasance or Downes Ranch | Molly's Pocket Mirror -- Martha's Swain | Pearson's Naval Compass -- the Braithwaite Manor boathouse | Dutch's Pipe and Lenny's Pocket Watch -- Vetter's Echo | Hosea's book -- a table inside Hagen Orchards northwest of Saint Denis | Sadie's Harmonica -- Granger's Hoggery | Oleander Sage -- the Lemoyne swamps | Bourbon and Hair Pomade -- general stores | Moonshine -- any fence. A third-party item-request layer has 11 markers with no location text, so its coordinates cannot be used.
 _source: https://reddead.fandom.com/wiki/Missable_Content_in_Redemption_2 ; https://guides4gamers.com/red-dead-redemption-2/pois/item-requests/ (P2 research 2026-10-30) · capture: web_fetch · confidence: medium · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:community-wiki]
 
-- Hunting-request locations (Ms. Hobbs) and stranger-strand locations were not researched. [location inventory incomplete]
-_source: https://www.powerpyx.com/red-dead-redemption-2-all-hunting-request-locations/ (P1 and P2 research 2026-10-30) · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:editorial-en]
+## Where the hunting-request animals are
+
+| Request | Animal | Where | Weapon | tier |
+|---|---|---|---|---|
+| 1 | Squirrel | almost anywhere in the northern half of the map, most often in the far northeast; herbivore bait on a road helps you see them | small game arrows or varmint rifle | progression |
+| 1 | Adult Rabbit | anywhere in the northern half of the map | varmint rifle | progression |
+| 2 | Cardinal | no place named; sits or flies, leaves when you come close | small game arrows or varmint rifle | progression |
+| 2 | Rat | the lit end of the cave behind the Elysian Pool waterfall, by day, with a lantern | small game arrows or varmint rifle | progression |
+| 2 | Woodpecker | almost anywhere in the northern half of the map | small game arrows or varmint rifle | progression |
+| 3 | Chipmunk | overlaps with squirrels, in fewer places | small game arrows or varmint rifle | progression |
+| 3 | Oriole | very rare, small fixed areas (map picture only) | small game arrows or varmint rifle | progression |
+| 3 | Robin | a few fixed areas (map picture only) | small game arrows or varmint rifle | progression |
+| 3 | Opossum | a few fixed areas (map picture only) | varmint rifle | progression |
+| 4 | Songbird | almost anywhere | small game arrows or varmint rifle | progression |
+| 4 | Sparrow | almost anywhere in the northern half of the map | small game arrows or varmint rifle | progression |
+| 4 | Toad | near rivers and lakes, and on islands | small game arrows or varmint rifle | progression |
+| 4 | Bullfrog | a few places near water; easily confused with toads | small game arrows or varmint rifle | progression |
+| 4 | Skunk | almost anywhere, more often in the northeast | varmint rifle | progression |
+| 5 | Cedar Waxwing | no place named | small game arrows or varmint rifle | story |
+| 5 | Bat | caves only, such as the one behind the Elysian Pool waterfall | small game arrows or varmint rifle | story |
+| 5 | Blue Jay | a few fixed areas, likes water (map picture only) | small game arrows or varmint rifle | story |
+| 5 | Crow | very common | small game arrows or varmint rifle | story |
+| 5 | Beaver | small fixed areas at rivers and one lake, seen there often | varmint rifle | story |
+
+_source: https://www.powerpyx.com/red-dead-redemption-2-all-hunting-request-locations/ (re-read 2026-12-24) · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Single source -- verify · class:editorial-en]
+
+- Two bugs to avoid. Before you mail a request, carry no perfect carcass that the next request needs: the follow-up may then never arrive, and the chain cannot be finished. If no post office shows a poster, finish the stranger strand "The Ties That Bind Us" first if you have it open.
+_source: https://www.powerpyx.com/red-dead-redemption-2-all-hunting-request-locations/ (re-read 2026-12-24) · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:editorial-en]
+
+- All animals of one request are mailed together, so hunt the one that has to ride on the saddle last, or it may spoil. The medium-sized ones (opossum, skunk, beaver) are accepted even after skinning.
+_source: https://reddead.fandom.com/wiki/A_Better_World,_A_New_Friend (read 2026-12-24) · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:community-wiki]
+
+- To make other animals appear: save by hand, quit to the title screen and continue. That puts new animals in the area each time.
+_source: https://www.powerpyx.com/red-dead-redemption-2-all-hunting-request-locations/ (re-read 2026-12-24) · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:editorial-en]
+
+Where the stranger strands start: `nav/architecture.md`, "Where the stranger strands start".

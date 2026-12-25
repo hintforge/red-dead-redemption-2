@@ -1,7 +1,7 @@
 # Red Dead Redemption 2 -- Architecture
 
 **status:** research-integrated <!-- scaffold | research-integrated | live-observed | reconciled -->
-**last_reconciled:** 2026-10-30
+**last_reconciled:** 2026-12-24
 **research_run:** P1 2026-10-30; P2 2026-10-30 (each a single deep-research result, no second tool to compare against)
 
 Cross-zone structural primitives. The persona reads this file for all cross-zone reasoning -- lookahead warnings (Rule 2), backtrack queries (Rule 3), reachability checks (Rule 4), locks-and-keys notifications (Rule 5). Per-zone gate lists live in `nav/<zone>.md` (created) and reference this file's graph by edge ID. Drift between this file and per-zone files is a bug; run a consistency pass after each ingestion.
@@ -160,6 +160,41 @@ Mission names per chapter are written in `sections/chapter_*.md`, where they are
 | Collectible sets (cigarette cards, dinosaur bones, dreamcatchers, rock carvings, exotics, legendary animals and fish, graves, treasure hunts, bounty posters, hunting requests, item requests) | see `items/collectibles.md` | see `items/collectibles.md` | various | 2 | see `items/collectibles.md` | progression |
 
 _source: https://reddead.fandom.com/wiki/Missable_Content_in_Redemption_2 ; https://www.rdr2.org/guides/red-dead-redemption-2-missable-quests-guide/ ; https://www.powerpyx.com/red-dead-redemption-2-all-weapons-locations/ (P1 research 2026-10-30) · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Confirmed: 2 sources, 1 language]
+
+### Where the stranger strands start
+
+Each strand with the chapter it opens in and the place of the first meeting. Strands that open in a later chapter are tagged late-game.
+
+| Strand | Opens | First meeting | tier |
+|---|---|---|---|
+| A Fine Night For It | Chapter 2, between 10 PM and 5 AM | Bluewater Marsh | progression |
+| A Fisher of Fish | after "A Fisher of Men" (Chapter 2) | Gill Landing | progression |
+| A Test of Faith | Chapter 2 | The Heartlands (Deborah MacGuiness) | progression |
+| All That Glitters | Chapter 2 | southwest of Horseshoe Overlook, by Flatneck Station | progression |
+| American Dreams | Chapter 2 | the first murder site, south-southwest of Wallace Station; ends in Valentine | progression |
+| Arcadia for Amateurs | Chapter 2 | southeast of Strawberry | progression |
+| Fundraiser | Chapter 2 | northwest Saint Denis | progression |
+| Geology for Beginners | Chapter 2 | Hawks Eye Cabin, northwest of Strawberry | progression |
+| Smoking and other Hobbies | after "Who is Not Without Sin" (Chapter 2) | Flatneck Station | progression |
+| The Noblest of Men, and a Woman | Chapter 2 | Valentine | progression |
+| The Smell of the Grease Paint | Chapter 2 | Van Horn Trading Post | progression |
+| To the Ends of the Earth | Chapter 2 | a camp south of the Heartland Oil Fields | progression |
+| He's British, of Course | Chapter 3 | west of Bluewater Marsh | late-game |
+| No Good Deed | after "American Distillation" (Chapter 3) | Rhodes | late-game |
+| The Iniquities of History | after "An Honest Mistake" (Chapter 3) | Rhodes; the search is at Compson's Stead | late-game |
+| Oh, Brother | after "The Battle of Shady Belle" | Valentine | late-game |
+| A Bright Bouncing Boy | Chapter 4 | by a pond in Saint Denis; later parts at Doverhill, at night | late-game |
+| Duchesses and other Animals | Chapter 4 | north of Saint Denis | late-game |
+| Idealism and Pragmatism for Beginners | after "The Gilded Cage" (Chapter 4) | northwest Saint Denis, at night | late-game |
+| The Artist's Way | Chapter 4 | northern Saint Denis | late-game |
+| The Mercies of Knowledge | Chapter 4; gone once the story's last chapter closes | northern Saint Denis | late-game |
+| The Ties That Bind Us | Chapter 4 | southern Rhodes | late-game |
+| The Wisdom of the Elders | Chapter 5 | Butcher Creek | late-game |
+| The Veteran | Chapter 6 | Veteran's Homestead, Grizzlies East | late-game |
+| The American Inferno, Burnt Out | epilogue | west of Blackwater, then Tanner's Reach | story |
+| A Better World, A New Friend | epilogue, after the five hunting requests | the taxidermist's house northeast of Strawberry | story |
+
+_source: https://reddead.fandom.com/wiki/Missions_in_Redemption_2 and the wiki's page for each strand (read 2026-12-24) · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Single source -- verify · class:community-wiki]
 
 ## Support Topology
 

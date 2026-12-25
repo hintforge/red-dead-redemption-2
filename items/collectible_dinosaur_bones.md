@@ -1,7 +1,7 @@
 # Red Dead Redemption 2 -- Dinosaur bones (30)
 
 **status:** research-integrated
-**last_reconciled:** 2026-10-30
+**last_reconciled:** 2026-12-24
 **research_run:** P1 2026-10-30; P2 2026-10-30
 
 Strand "A Test of Faith" with Deborah MacGuiness. Rows are keyed on the nearest named landmark and the in-game map lettering; the source guides publish no coordinates, so none are given here.
@@ -67,6 +67,6 @@ _source: https://reddead.fandom.com/wiki/Dinosaur_Bones (P1 research 2026-10-30)
 
 Note: the wiki's state labels disagree with other guides for some rows (it files "Grizzlies West - Valentine" under Ambarino); the landmark is the reliable key.
 
-The second guide (PowerPyx) numbers the bones differently and gives landmark words for only some: its #3 is under an oil platform, down a ladder into a dark cave; #4 and #5 are at Dewberry Creek in dry dirt between three boulders (#5 below the "L" of Lemoyne); #7 is on a mountain west of the Kamassa River on a rock plateau one level down; #24 is a grassy area near the San Luis River; #25 is the cliff edge at Rio Del Lobo Rock; #27 is a small hill west of Jorge's Gap behind bushes; #30 is on a mountain north of Tumbleweed by its north path. Its other 23 entries are described by terrain only ("hilltop", "fossilized in a wall"), with the place shown in screenshots. Eight bones are in New Austin. [location inventory incomplete for the PowerPyx numbering]
+The second guide (PowerPyx) numbers the bones differently and gives landmark words for only some: its #3 is under an oil platform, down a ladder into a dark cave; #4 and #5 are at Dewberry Creek in dry dirt between three boulders (#5 below the "L" of Lemoyne); #7 is on a mountain west of the Kamassa River on a rock plateau one level down; #24 is a grassy area near the San Luis River; #25 is the cliff edge at Rio Del Lobo Rock; #27 is a small hill west of Jorge's Gap behind bushes; #30 is on a mountain north of Tumbleweed by its north path. Its other 23 entries are described by terrain only ("hilltop", "fossilized in a wall"), with the place shown in screenshots. Eight bones are in New Austin. The table above has a place for all 30 bones, so use it, not PowerPyx's numbers.
 _source: https://www.powerpyx.com/red-dead-redemption-2-all-dinosaur-bones-locations/ (P2 research 2026-10-30) · capture: web_fetch · confidence: medium · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Single source -- verify · class:editorial-en]
 _source: https://reddead.fandom.com/wiki/Dinosaur_Bones (P1 research 2026-10-30) · capture: web_fetch · confidence: medium · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Single source -- verify · class:community-wiki]

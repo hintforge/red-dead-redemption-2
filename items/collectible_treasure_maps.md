@@ -1,10 +1,10 @@
 # Red Dead Redemption 2 -- Treasure hunts
 
 **status:** research-integrated
-**last_reconciled:** 2026-10-30
+**last_reconciled:** 2026-12-24
 **research_run:** P1 2026-10-30; P2 2026-10-30
 
-Multi-map treasure hunts. Steps are landmark or picture puzzles (the hybrid localization class), so each step names a landmark. Puzzle dial 1 allows naming the hunt and its first map; later steps are request-based hints. [location inventory incomplete] Counts disagree between sources: IGN lists 11 treasure stashes, PowerPyx traces 6 chains, a third-party map shows 27 treasure markers; the 100% checklist needs one chain per one page and three per another.
+Multi-map treasure hunts. Steps are landmark or picture puzzles (the hybrid localization class), so each step names a landmark. Puzzle dial 1 allows naming the hunt and its first map; later steps are request-based hints. Counts disagree between sources: IGN lists 11 treasure stashes, PowerPyx traces 6 chains, a third-party map shows 27 treasure markers; the 100% checklist needs one chain per one page and three per another.
 _source: https://www.ign.com/wikis/red-dead-redemption-2/Treasure_Maps ; https://www.powerpyx.com/red-dead-redemption-2-treasure-map-locations-solutions/ ; https://www.powerpyx.com/red-dead-redemption-2-100-guide-checklist/ ; https://rdr2map.com/ (P1 research 2026-10-30) · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Contradicted across sources -- see notes]
 
 ## Hunts found by two publications (PowerPyx and IGN)
@@ -32,11 +32,22 @@ _source: https://www.powerpyx.com/red-dead-redemption-2-all-weapons-locations/ ;
 _source: https://www.powerpyx.com/red-dead-redemption-2-treasure-map-locations-solutions/ (P1 research 2026-10-30) · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:editorial-en]
 > **Cross-system dependency** -- see `dependencies.md` DEP-002.
 
-- IGN's treasure index also names a 4-map hunt, a further 3-map hunt, a Strange Statues puzzle and a Panoramic Map; IGN's pages were not read. The two hunts below come from rdr2.org; the Strange Statues puzzle and the Panoramic Map remain unread. [unlock-chain incomplete -- container/tier unknown]
-_source: https://www.ign.com/wikis/red-dead-redemption-2/Treasure_Maps (P1 research 2026-10-30) · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:editorial-en]
+- Sketched Map: inside the chimney of Reed Cottage, north of Annesburg. It leads to a tree marked with an "X" near the northwest ridge of Elysian Pool, below the second "R" of Kamassa River on the map; from there 20 steps north and 5 steps east, a gold ingot lies under a rock. With a gold ingot already in the satchel the pick-up can fail; sell it to a fence first. This map does not count toward the Explorer challenges.
+_source: https://reddead.fandom.com/wiki/Sketched_Map (read 2026-12-24) · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:community-wiki]
 
-- The 4-map hunt in IGN's treasure index is Landmarks of Riches; IGN's pages were not read.
-_source: https://www.ign.com/wikis/red-dead-redemption-2/Treasure_Maps (P1 research 2026-10-30) · capture: web_fetch · confidence: low · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Single source -- verify · class:editorial-en]
+- Panoramic Map: a chance find in the Grizzlies, in the hands of a pair of frozen settlers whose bodies appear on the map. Its lines point at a ridge near the southwest peak of Mount Shann with similar markings. IGN calls it unsolved: no treasure is known.
+_source: https://www.ign.com/wikis/red-dead-redemption-2/Panoramic_Map (read 2026-12-24) · capture: web_fetch · confidence: medium · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:editorial-en]
+
+## Strange Statues (a puzzle, not a map hunt)
+
+- Where it is: a cave in Grizzlies East, northeast of Bacchus Station, entered through a crack in the rock. The clue is a cave painting at Window Rock, west of Fort Wallace in Grizzlies West. The reward is 3 gold bars.
+_source: https://www.rdr2.org/guides/red-dead-redemption-2-strange-statues-puzzle-guide/ ; https://reddead.fandom.com/wiki/Strange_Statues ; https://reddead.fandom.com/wiki/Strange_Statues_(Cave_Painting) (read 2026-12-24) · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Confirmed: 2 sources, 1 language]
+
+- First hint: each of the seven statues shows a different number of fingers, and each has a button. The painting tells you which statues matter: look at the birds, and leave out the ones that hang upside down.
+_source: https://reddead.fandom.com/wiki/Strange_Statues_(Cave_Painting) ; https://www.rdr2.org/guides/red-dead-redemption-2-strange-statues-puzzle-guide/ (read 2026-12-24) · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Confirmed: 2 sources, 1 language]
+
+- Solution: count the tail feathers of the upright birds, which gives the prime numbers, and press the buttons of the statues with 2, 3, 5 and 7 fingers in that order. A second button on the back of every statue resets the puzzle. The pedestal in the middle then opens.
+_source: https://www.rdr2.org/guides/red-dead-redemption-2-strange-statues-puzzle-guide/ ; https://reddead.fandom.com/wiki/Strange_Statues_(Cave_Painting) (read 2026-12-24) · capture: web_fetch · confidence: high · enemy-tier: 2 · puzzle-tier: 2 · category: mainline · spoiler: late-game_ [Confirmed: 2 sources, 1 language]
 
 ## Hunts added by the second phase (rdr2.org, one publication)
 

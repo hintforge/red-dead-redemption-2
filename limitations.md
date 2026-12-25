@@ -72,7 +72,7 @@ Discovery was one combined search on 2026-10-30; it does not prove other tools d
 - **Video walkthroughs**: none transcribed in P1 or P2. Both phases' own "deep enough" checks record that miss.
 - **Non-English coverage**: German (legendary animals, gates, bounties, fast travel), Spanish and Russian (fast travel) only; none for cigarette cards, exotics, dreamcatchers or treasure.
 - **Bloxodes wiki** (bloxodes.com/red-dead): found in a P2 search snippet; claims all 19 exotics and "23 treasure map locations"; not read; possibly machine-written, so not used.
-- Gaps recorded as unresolved, not invented: the homestead list for "Breaking and Entering" beyond seven candidates, exotic orchid spot lists, hunting-request poster locations, stranger-strand locations, gang-hideout unlock conditions, the lantern's source, and whether sleeping in camp autosaves.
+- Gaps recorded as unresolved, not invented: whether Carmody Dell counts for "Breaking and Entering", single spots for most orchids other than Lady Slipper, the spawn areas of the rarer hunting-request animals (map pictures only), gang-hideout unlock conditions, the lantern's source, and whether sleeping in camp autosaves.
 
 ## Always-blocked categories
 
