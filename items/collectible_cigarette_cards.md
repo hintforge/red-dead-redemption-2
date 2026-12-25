@@ -179,12 +179,14 @@ _source: https://www.rdr2.org/guides/red-dead-redemption-2-all-cigarette-cards-l
 
 _source: https://www.rdr2.org/guides/red-dead-redemption-2-all-cigarette-cards-location-guide/ ; https://www.rdr2.org/guides/red-dead-redemption-2-all-cigarette-cards-location-guide/2/ ; https://www.rdr2.org/guides/red-dead-redemption-2-all-cigarette-cards-location-guide/3/ (P2 research 2026-10-30) ; https://reddead.fandom.com/wiki/Cigarette_Cards and its twelve card-set pages (read 2026-12-24) · capture: web_fetch · confidence: high · enemy-tier: 3 · puzzle-tier: 3 · category: mainline · spoiler: story_ [Confirmed: 2 sources, 1 language]
 
-Two cards are in different places depending on the source, and neither was checked in the game. For the Turkoman try the cabin at O'Creagh's Run first: a third-party map puts its marker there too.
+Two cards are in different places depending on the source, and neither was checked in the game.
 
 | Set | Card | Location | Named place (wiki) | tier |
 |---|---|---|---|---|
 | Amazing Inventions | Cylinder Phonograph | inside Keane's Saloon, Valentine | differs: Smithfield's Saloon, Valentine: street-facing windowsill next to the piano | progression |
 | Breeds of Horses | Turkoman | workbench in a cabin near O'Creagh's Run, Grizzlies East | differs: Fort Wallace, crate at the base of the northwest tower, open only for part of the story | progression |
 
-_source: https://www.rdr2.org/guides/red-dead-redemption-2-all-cigarette-cards-location-guide/ (P2 research 2026-10-30) against https://reddead.fandom.com/wiki/Cigarette_Cards and its card-set pages (read 2026-12-24) · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Single source -- verify · class:community-wiki+editorial-en]
+_source: https://www.rdr2.org/guides/red-dead-redemption-2-all-cigarette-cards-location-guide/ (P2 research 2026-10-30) against https://reddead.fandom.com/wiki/Cigarette_Cards and its card-set pages (read 2026-12-24) · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Contradicted across sources]
+
+For the Turkoman try the cabin at O'Creagh's Run first: a third-party map puts its marker there too.
 _source: https://www.rdr2.org/guides/red-dead-redemption-2-all-cigarette-cards-location-guide/ ; https://rdr2map.com/ ; https://reddead.fandom.com/wiki/Horses_Card_Set ; https://reddead.fandom.com/wiki/Amazing_Inventions_Card_Set (read 2026-12-24) · capture: web_fetch · confidence: low · enemy-tier: 1 · puzzle-tier: 1 · category: mainline · spoiler: progression_ [Contradicted across sources -- see notes]
